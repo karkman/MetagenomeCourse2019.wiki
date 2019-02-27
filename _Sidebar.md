@@ -1,2 +1,2 @@
 *Links:*   
-[GitHub](www.github.com)
+[GitHub](https://www.github.com)
