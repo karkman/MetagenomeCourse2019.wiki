@@ -1,1 +1,1 @@
-Welcome to the MetagenomeCourse2019 wiki!
+# Welcome to the MetagenomeCourse2019 wiki!
